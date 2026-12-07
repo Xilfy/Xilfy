@@ -2,7 +2,6 @@
 
 ```csharp
 dc: @oohij
-https://silfy.dev/
 ```
 &zwnj; 
 &zwnj; 
