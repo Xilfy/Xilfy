@@ -2,7 +2,8 @@
 
 ```csharp
 tt, dc : @silfyxd
-owner of nightmc.lol
+I code 4fun
+founder of nightmc.lol
 ```
 &zwnj; 
 &zwnj; 
